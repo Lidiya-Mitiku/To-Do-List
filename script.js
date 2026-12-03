@@ -33,7 +33,7 @@ function saveData(){
     localStorage.setItem("data",taskList.innerHTML);
 }
 
- //todisplay a  data whenever open the website again
+
 
  function showTask(){
     taskList.innerHTML=localStorage.getItem("data");
