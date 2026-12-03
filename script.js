@@ -1,4 +1,4 @@
-sconst inputBox=document.getElementById("input-box");
+const inputBox=document.getElementById("input-box");
 
 const taskList=document.getElementById("task-list");
 
